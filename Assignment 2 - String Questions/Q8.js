@@ -40,7 +40,8 @@ for (let i = 0; i < characters.length; i++) {
     let count = 0;
 
     for (let j = 0; j < string.length; j++) {
-        if (characters[i] == string[j]) {
+        if (characters[i] == string[j]) 
+        {
             count++;
         }
     }
@@ -48,7 +49,10 @@ for (let i = 0; i < characters.length; i++) {
     if (count > first) {
         second = first;
         first = count;
-    } else if (count < first && count > second) {
+    }
+
+    else if (count < first && count > second) 
+    {
         second = count;
     }
 }
@@ -70,6 +74,7 @@ for (let i = 0; i < characters.length; i++) {
 
 if (second == 0) {
     console.log("Second highest repeating character not found");
-} else {
+} 
+else {
     console.log(result);
 }

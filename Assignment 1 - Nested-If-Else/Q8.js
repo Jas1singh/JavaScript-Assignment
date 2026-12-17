@@ -16,8 +16,9 @@ Unit5 = 500
 Unit6 = 390
 
 Output:
-Highest Stock = 500 do with javascript
+Highest Stock = 500 
 
+do with javascript
 */
 
 let unit1 = 120;
@@ -29,125 +30,218 @@ let unit6 = 390;
 
 let highest;
 
-if (unit1 > unit2) {
-    if (unit1 > unit3) {
-        if (unit1 > unit4) {
-            if (unit1 > unit5) {
-                if (unit1 > unit6) {
+if (unit1 > unit2) 
+{
+    if (unit1 > unit3) 
+    {
+        if (unit1 > unit4) 
+        {
+            if (unit1 > unit5) 
+            {
+                if (unit1 > unit6) 
+                {
                     highest = unit1;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
-        } else {
-            if (unit4 > unit5) {
-                if (unit4 > unit6) {
+        } 
+        else 
+        {
+            if (unit4 > unit5) 
+            {
+                if (unit4 > unit6) 
+                {
                     highest = unit4;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
         }
-    } else {
-        if (unit3 > unit4) {
-            if (unit3 > unit5) {
-                if (unit3 > unit6) {
+    } 
+    else 
+    {
+        if (unit3 > unit4) 
+        {
+            if (unit3 > unit5) 
+            {
+                if (unit3 > unit6) 
+                {
                     highest = unit3;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
-        } else {
-            if (unit4 > unit5) {
-                if (unit4 > unit6) {
+        } 
+        else 
+        {
+            if (unit4 > unit5) 
+            {
+                if (unit4 > unit6) 
+                {
                     highest = unit4;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
         }
     }
-} else {
-    if (unit2 > unit3) {
-        if (unit2 > unit4) {
-            if (unit2 > unit5) {
-                if (unit2 > unit6) {
+} 
+else 
+{
+    if (unit2 > unit3) 
+    {
+        if (unit2 > unit4) 
+        {
+            if (unit2 > unit5) 
+            {
+                if (unit2 > unit6) 
+                {
                     highest = unit2;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
-        } else {
-            if (unit4 > unit5) {
-                if (unit4 > unit6) {
+        } 
+        else 
+        {
+            if (unit4 > unit5) 
+            {
+                if (unit4 > unit6) 
+                {
                     highest = unit4;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
         }
-    } else {
-        if (unit3 > unit4) {
-            if (unit3 > unit5) {
-                if (unit3 > unit6) {
+    } 
+    else 
+    {
+        if (unit3 > unit4) 
+        {
+            if (unit3 > unit5) 
+            {
+                if (unit3 > unit6) 
+                {
                     highest = unit3;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }
-        } else {
-            if (unit4 > unit5) {
-                if (unit4 > unit6) {
+        } 
+        else 
+        {
+            if (unit4 > unit5) 
+            {
+                if (unit4 > unit6) 
+                {
                     highest = unit4;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
-            } else {
-                if (unit5 > unit6) {
+            } 
+            else 
+            {
+                if (unit5 > unit6) 
+                {
                     highest = unit5;
-                } else {
+                } 
+                else 
+                {
                     highest = unit6;
                 }
             }

@@ -26,18 +26,29 @@ let existingLoans = 1;
 
 let loanStatus;
 
-if (salary >= 30000) {
-    if (creditScore >= 750) {
+if (salary >= 30000) 
+    {
+    if (creditScore >= 750) 
+        {
         loanStatus = "Approved";
-    } else {
-        if (existingLoans < 2) {
+        } 
+
+    else 
+    {
+        if (existingLoans < 2)  
+            {
             loanStatus = "Conditional Approval";
-        } else {
+            } 
+        else 
+            {
             loanStatus = "Rejected";
-        }
+            }
     }
-} else {
+   }
+    
+else 
+    {
     loanStatus = "Rejected";
-}
+    }
 
 console.log("Loan Status = " + loanStatus);

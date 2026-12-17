@@ -25,17 +25,26 @@ let goal = "weight loss";
 
 let plan;
 
-if (age >= 18) {
-    if (weight >= 80) {
-        if (goal == "weight loss") {
+if (age >= 18) 
+{
+    if (weight >= 80) 
+    {
+        if (goal == "weight loss") 
+        {
             plan = "Cardio Plan";
-        } else {
+        } 
+        else 
+        {
             plan = "Strength Plan";
         }
-    } else {
+    } 
+    else 
+    {
         plan = "General Fitness Plan";
     }
-} else {
+} 
+else 
+{
     plan = "Not Allowed";
 }
 

@@ -26,17 +26,26 @@ let pin = "correct";
 
 let result;
 
-if (balance >= withdrawalAmount) {
-    if (withdrawalAmount <= 10000) {
-        if (pin == "correct") {
+if (balance >= withdrawalAmount) 
+{
+    if (withdrawalAmount <= 10000) 
+    {
+        if (pin == "correct") 
+        {
             result = "Transaction Successful";
-        } else {
+        } 
+        else 
+        {
             result = "Invalid PIN";
         }
-    } else {
+    } 
+    else 
+    {
         result = "Limit Exceeded";
     }
-} else {
+} 
+else 
+{
     result = "Insufficient Balance";
 }
 

@@ -26,20 +26,32 @@ let day = "weekend";
 
 let ticketPrice;
 
-if (age < 18) {
-    if (showTime == "morning") {
+if (age < 18) 
+{
+    if (showTime == "morning") 
+    {
         ticketPrice = 100;
-    } else {
+    } 
+    else 
+    {
         ticketPrice = 150;
     }
-} else {
-    if (showTime == "evening") {
-        if (day == "weekend") {
+} 
+else 
+{
+    if (showTime == "evening") 
+    {
+        if (day == "weekend") 
+        {
             ticketPrice = 300;
-        } else {
+        } 
+        else 
+        {
             ticketPrice = 250;
         }
-    } else {
+    } 
+    else 
+    {
         ticketPrice = 200;
     }
 }

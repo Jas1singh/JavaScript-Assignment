@@ -21,12 +21,10 @@ let result = "";
 for (let i = 0; i < string.length; i++) {
     let ch = string[i];
 
-    if ((ch >= 'A' && ch <= 'Z') ||
-        (ch >= 'a' && ch <= 'z') ||
-        (ch >= '0' && ch <= '9') ||
-        ch == " ") {
+    if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9') || ch == " ")
+        {
         result = result + ch;
-    }
+        }
 }
 
 string = result;

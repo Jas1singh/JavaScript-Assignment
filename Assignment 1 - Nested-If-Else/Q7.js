@@ -25,17 +25,26 @@ let salary = 40000;
 
 let bonus;
 
-if (experience >= 5) {
-    if (rating >= 4) {
-        if (salary < 50000) {
+if (experience >= 5) 
+{
+    if (rating >= 4) 
+    {
+        if (salary < 50000) 
+        {
             bonus = salary * 20 / 100;
-        } else {
+        } 
+        else 
+        {
             bonus = salary * 10 / 100;
         }
-    } else {
+    } 
+    else 
+    {
         bonus = salary * 5 / 100;
     }
-} else {
+} 
+else 
+{
     bonus = 0;
 }
 

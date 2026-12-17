@@ -25,18 +25,27 @@ let userType = "Premium";
 let discount;
 let finalAmount;
 
-if (cartValue >= 5000) {
-    if (userType == "Premium") {
+if (cartValue >= 5000) 
+{
+    if (userType == "Premium") 
+        {
         discount = 20;
-    } else {
+        }
+
+    else {
         discount = 10;
-    }
-} else {
-    if (cartValue >= 2000) {
+         }
+}
+else 
+{
+    if (cartValue >= 2000) 
+        {
         discount = 5;
-    } else {
+        } 
+    else 
+        {
         discount = 0;
-    }
+        }
 }
 
 finalAmount = cartValue - (cartValue * discount / 100);

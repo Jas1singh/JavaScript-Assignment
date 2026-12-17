@@ -19,17 +19,26 @@ Usage Category = Moderate Usage
 let units = 220;
 let category;
 
-if (units >= 100) {
-    if (units >= 300) {
+if (units >= 100) 
+{
+    if (units >= 300) 
+    {
         category = "High Usage";
-    } else {
-        if (units >= 200) {
+    } 
+    else 
+    {
+        if (units >= 200) 
+        {
             category = "Moderate Usage";
-        } else {
+        } 
+        else 
+        {
             category = "Normal Usage";
         }
     }
-} else {
+} 
+else 
+{
     category = "Low Usage";
 }
 
